@@ -1,0 +1,7 @@
+library(readr)
+df<- read.csv("/Users/alysharaihana/Downloads/NAexample.csv")
+View(df)
+df$VarA[is.na(df$VarA)]<-sd(na.omit(df$VarA))
+df$VarB[is.na(df$VarB)]<-mean(df$VarB,na.rm=TRUE)
+df$VarC[is.na(df$VarC)]<-median(df$VarC,na.rm=TRUE)
+View(df)
